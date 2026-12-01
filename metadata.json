@@ -1,0 +1,6 @@
+{
+  "name": "SECURE VAULT PRO – Coffre-fort numérique",
+  "description": "Coffre-fort numérique professionnel avec chiffrement AES-256-GCM, dérivation PBKDF2-SHA-256 et stockage local persistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
